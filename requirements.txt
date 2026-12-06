@@ -1,0 +1,7 @@
+# Install the SAME TensorFlow version that Colab used (see versions.txt from output.zip), e.g.:
+#   pip install tensorflow==2.19.0
+tensorflow
+flask
+opencv-python
+numpy
+gTTS

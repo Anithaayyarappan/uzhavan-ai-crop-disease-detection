@@ -1,0 +1,64 @@
+:root {
+  --green-dark: #1b5e20;
+  --green: #2e7d32;
+  --green-light: #e8f5e9;
+}
+
+body {
+  font-family: "Poppins", "Noto Sans Tamil", sans-serif;
+  background: #f4f8f4;
+}
+body.lang-ta { font-family: "Noto Sans Tamil", "Poppins", sans-serif; }
+
+.app-nav { background: linear-gradient(90deg, var(--green-dark), var(--green)); }
+.brand-ta { font-family: "Noto Sans Tamil", sans-serif; font-weight: 600; opacity: .9; }
+
+.hero {
+  background: linear-gradient(135deg, #e8f5e9, #fffde7);
+  border-radius: 16px;
+  padding: 2rem 1rem;
+  border: 1px solid #dcedc8;
+}
+.hero h1 { color: var(--green-dark); }
+
+.card { border: none; border-radius: 14px; }
+.nav-pills .nav-link.active { background-color: var(--green); }
+.nav-pills .nav-link { color: var(--green); }
+
+.drop-zone {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem;
+  border: 2px dashed #81c784; border-radius: 12px; padding: 2.5rem 1rem;
+  text-align: center; cursor: pointer; color: var(--green); background: var(--green-light);
+  transition: .2s; width: 100%;
+}
+.drop-zone:hover, .drop-zone.drag { background: #c8e6c9; border-color: var(--green); }
+
+.camera-box { position: relative; background: #000; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; }
+.camera-box video { width: 100%; height: 100%; object-fit: cover; }
+.camera-guide {
+  position: absolute; inset: 15%; border: 3px dashed rgba(255,255,255,.8); border-radius: 50% 10%;
+  pointer-events: none;
+}
+
+.preview-img { max-height: 260px; width: 100%; object-fit: contain; background: #fafafa; }
+.result-img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+
+.placeholder-card { min-height: 380px; background: #fff; }
+.steps-list li { margin-bottom: .3rem; }
+
+.remedy { border-left: 5px solid; }
+.remedy h6 { font-weight: 700; }
+.remedy.symptoms { border-color: #6c757d; }
+.remedy.organic { border-color: #2e7d32; background: #f1f8e9; }
+.remedy.chemical { border-color: #1565c0; background: #e3f2fd; }
+.remedy.prevention { border-color: #f9a825; background: #fffde7; }
+
+.stat .stat-num { font-size: 2rem; font-weight: 700; }
+.thumb { width: 48px; height: 48px; object-fit: cover; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+  .report { box-shadow: none !important; }
+  main.container { max-width: 100%; padding: 0; }
+}

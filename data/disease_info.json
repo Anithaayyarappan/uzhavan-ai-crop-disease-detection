@@ -1,0 +1,228 @@
+{
+  "crops": {
+    "Apple": {"en": "Apple", "ta": "ஆப்பிள்"},
+    "Blueberry": {"en": "Blueberry", "ta": "புளூபெர்ரி"},
+    "Cherry_(including_sour)": {"en": "Cherry", "ta": "செர்ரி"},
+    "Corn_(maize)": {"en": "Maize (Corn)", "ta": "மக்காச்சோளம்"},
+    "Grape": {"en": "Grape", "ta": "திராட்சை"},
+    "Orange": {"en": "Orange", "ta": "ஆரஞ்சு"},
+    "Peach": {"en": "Peach", "ta": "பீச்"},
+    "Pepper,_bell": {"en": "Bell Pepper", "ta": "குடைமிளகாய்"},
+    "Potato": {"en": "Potato", "ta": "உருளைக்கிழங்கு"},
+    "Raspberry": {"en": "Raspberry", "ta": "ராஸ்பெர்ரி"},
+    "Soybean": {"en": "Soybean", "ta": "சோயாபீன்"},
+    "Squash": {"en": "Squash", "ta": "பூசணி"},
+    "Strawberry": {"en": "Strawberry", "ta": "ஸ்ட்ராபெர்ரி"},
+    "Tomato": {"en": "Tomato", "ta": "தக்காளி"}
+  },
+  "diseases": {
+    "Apple___Apple_scab": {
+      "name": {"en": "Apple Scab", "ta": "ஆப்பிள் சொறி நோய்"},
+      "pathogen": "Fungus - Venturia inaequalis",
+      "symptoms": {"en": "Olive-green to black velvety spots on leaves and fruit; leaves may curl and drop early.", "ta": "இலைகள் மற்றும் பழங்களில் ஆலிவ் பச்சை முதல் கருப்பு நிற வெல்வெட் போன்ற புள்ளிகள்; இலைகள் சுருண்டு முன்கூட்டியே உதிரும்."},
+      "organic": {"en": "Remove and burn fallen leaves. Spray neem oil 3% (30 ml/L with a little soap) or Bacillus subtilis every 7–10 days.", "ta": "உதிர்ந்த இலைகளை அகற்றி எரிக்கவும். 3% வேப்ப எண்ணெய் (லிட்டருக்கு 30 மி.லி, சிறிது சோப்புடன்) அல்லது பேசில்லஸ் சப்டிலிஸ் 7–10 நாட்களுக்கு ஒருமுறை தெளிக்கவும்."},
+      "chemical": {"en": "Spray Mancozeb 2.5 g/L or Captan 2 g/L at 10–14 day intervals.", "ta": "மான்கோசெப் லிட்டருக்கு 2.5 கிராம் அல்லது கேப்டான் லிட்டருக்கு 2 கிராம் 10–14 நாள் இடைவெளியில் தெளிக்கவும்."},
+      "prevention": {"en": "Plant resistant varieties, prune for air flow, avoid overhead watering.", "ta": "நோய் எதிர்ப்பு ரகங்களை நடவும், காற்றோட்டத்திற்காக கிளைகளைக் கத்தரிக்கவும், மேலிருந்து நீர் பாய்ச்சுவதைத் தவிர்க்கவும்."}
+    },
+    "Apple___Black_rot": {
+      "name": {"en": "Black Rot", "ta": "கருப்பு அழுகல் நோய்"},
+      "pathogen": "Fungus - Botryosphaeria obtusa",
+      "symptoms": {"en": "Purple spots on leaves that turn brown with a 'frog-eye' look; fruit rots black.", "ta": "இலைகளில் ஊதா நிறப் புள்ளிகள் பின்னர் பழுப்பாக மாறி 'தவளைக் கண்' போல் தோன்றும்; பழங்கள் கருப்பாக அழுகும்."},
+      "organic": {"en": "Cut out dead branches and cankers, remove shrivelled fruit; spray Bordeaux mixture 1%.", "ta": "காய்ந்த கிளைகள் மற்றும் புண்களை வெட்டி அகற்றவும், சுருங்கிய பழங்களை அகற்றவும்; 1% போர்டோ கலவை தெளிக்கவும்."},
+      "chemical": {"en": "Spray Captan 2 g/L or Thiophanate-methyl 1 g/L during the growing season.", "ta": "வளர்ச்சிப் பருவத்தில் கேப்டான் லிட்டருக்கு 2 கிராம் அல்லது தியோபனேட்-மெத்தில் லிட்டருக்கு 1 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Keep the orchard clean, prune every winter, avoid wounding the bark.", "ta": "தோட்டத்தைச் சுத்தமாக வைக்கவும், ஆண்டுதோறும் கத்தரிக்கவும், மரப்பட்டையில் காயம் ஏற்படாமல் பார்த்துக்கொள்ளவும்."}
+    },
+    "Apple___Cedar_apple_rust": {
+      "name": {"en": "Cedar Apple Rust", "ta": "சீடர் ஆப்பிள் துரு நோய்"},
+      "pathogen": "Fungus - Gymnosporangium juniperi-virginianae",
+      "symptoms": {"en": "Bright yellow-orange spots on the upper leaf surface, with small tube-like growths underneath.", "ta": "இலையின் மேற்பரப்பில் பிரகாசமான மஞ்சள்-ஆரஞ்சு புள்ளிகள், அடிப்பகுதியில் சிறிய குழாய் போன்ற அமைப்புகள்."},
+      "organic": {"en": "Remove nearby juniper/cedar host trees; spray wettable sulphur 2 g/L.", "ta": "அருகிலுள்ள ஜூனிபர்/சீடர் மரங்களை அகற்றவும்; நனையும் கந்தகம் லிட்டருக்கு 2 கிராம் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Myclobutanil 1 ml/L or Mancozeb 2.5 g/L from bud break.", "ta": "மொட்டு வெடிக்கும் போதிருந்து மைக்ளோபியூட்டானில் லிட்டருக்கு 1 மி.லி அல்லது மான்கோசெப் லிட்டருக்கு 2.5 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Grow rust-resistant varieties and keep junipers away from the orchard.", "ta": "துரு நோய் எதிர்ப்பு ரகங்களை வளர்க்கவும்; ஜூனிபர் மரங்களைத் தோட்டத்திலிருந்து தொலைவில் வைக்கவும்."}
+    },
+    "Cherry_(including_sour)___Powdery_mildew": {
+      "name": {"en": "Powdery Mildew", "ta": "சாம்பல் நோய்"},
+      "pathogen": "Fungus - Podosphaera clandestina",
+      "symptoms": {"en": "White powdery patches on young leaves; leaves curl and become distorted.", "ta": "இளம் இலைகளில் வெள்ளை நிறப் பொடி போன்ற திட்டுகள்; இலைகள் சுருண்டு உருக்குலையும்."},
+      "organic": {"en": "Spray baking soda (5 g/L) with a few drops of soap, or neem oil 3%.", "ta": "சமையல் சோடா (லிட்டருக்கு 5 கிராம்) சில துளி சோப்புடன் அல்லது 3% வேப்ப எண்ணெய் தெளிக்கவும்."},
+      "chemical": {"en": "Spray wettable sulphur 2.5 g/L or Hexaconazole 1 ml/L.", "ta": "நனையும் கந்தகம் லிட்டருக்கு 2.5 கிராம் அல்லது ஹெக்சகோனசோல் லிட்டருக்கு 1 மி.லி தெளிக்கவும்."},
+      "prevention": {"en": "Prune for sunlight and air flow; avoid excess nitrogen fertilizer.", "ta": "சூரிய ஒளி மற்றும் காற்றோட்டத்திற்காகக் கத்தரிக்கவும்; அதிக தழைச்சத்து உரத்தைத் தவிர்க்கவும்."}
+    },
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+      "name": {"en": "Gray Leaf Spot", "ta": "சாம்பல் இலைப்புள்ளி நோய்"},
+      "pathogen": "Fungus - Cercospora zeae-maydis",
+      "symptoms": {"en": "Long, narrow, rectangular gray-tan spots running parallel to the leaf veins.", "ta": "இலை நரம்புகளுக்கு இணையாக நீண்ட, குறுகிய, செவ்வக வடிவ சாம்பல்-பழுப்புப் புள்ளிகள்."},
+      "organic": {"en": "Rotate crops, plough in crop residue; spray Pseudomonas fluorescens 10 g/L.", "ta": "பயிர் சுழற்சி செய்யவும், பயிர்க் கழிவுகளை உழுது புதைக்கவும்; சூடோமோனாஸ் ஃப்ளூரசன்ஸ் லிட்டருக்கு 10 கிராம் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Propiconazole 1 ml/L or Azoxystrobin 1 ml/L at the first symptoms.", "ta": "அறிகுறி தோன்றியவுடன் புரோபிகோனசோல் லிட்டருக்கு 1 மி.லி அல்லது அசாக்சிஸ்ட்ரோபின் லிட்டருக்கு 1 மி.லி தெளிக்கவும்."},
+      "prevention": {"en": "Use resistant hybrids and avoid planting maize continuously in the same field.", "ta": "நோய் எதிர்ப்பு வீரிய ரகங்களைப் பயன்படுத்தவும்; ஒரே வயலில் தொடர்ந்து மக்காச்சோளம் பயிரிடுவதைத் தவிர்க்கவும்."}
+    },
+    "Corn_(maize)___Common_rust_": {
+      "name": {"en": "Common Rust", "ta": "துரு நோய்"},
+      "pathogen": "Fungus - Puccinia sorghi",
+      "symptoms": {"en": "Small, raised, cinnamon-brown powdery pustules on both sides of the leaf.", "ta": "இலையின் இரு பக்கங்களிலும் சிறிய, புடைத்த, இலவங்கப்பட்டை-பழுப்பு நிறப் பொடிக் கொப்புளங்கள்."},
+      "organic": {"en": "Remove heavily infected leaves; spray neem oil 3% early in the infection.", "ta": "அதிகம் பாதிக்கப்பட்ட இலைகளை அகற்றவும்; நோயின் ஆரம்பத்தில் 3% வேப்ப எண்ணெய் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Mancozeb 2.5 g/L or Propiconazole 1 ml/L.", "ta": "மான்கோசெப் லிட்டருக்கு 2.5 கிராம் அல்லது புரோபிகோனசோல் லிட்டருக்கு 1 மி.லி தெளிக்கவும்."},
+      "prevention": {"en": "Grow rust-resistant hybrids and sow early in the season.", "ta": "துரு நோய் எதிர்ப்பு வீரிய ரகங்களை வளர்க்கவும்; பருவத்தின் தொடக்கத்தில் விதைக்கவும்."}
+    },
+    "Corn_(maize)___Northern_Leaf_Blight": {
+      "name": {"en": "Northern Leaf Blight", "ta": "வடக்கு இலைக்கருகல் நோய்"},
+      "pathogen": "Fungus - Exserohilum turcicum",
+      "symptoms": {"en": "Long cigar-shaped gray-green to tan lesions, 3–15 cm long, on the leaves.", "ta": "இலைகளில் 3–15 செ.மீ நீளமுள்ள சுருட்டு வடிவ சாம்பல்-பச்சை முதல் பழுப்பு நிறப் புண்கள்."},
+      "organic": {"en": "Rotate with pulses, destroy crop residue; spray Trichoderma or Pseudomonas fluorescens 10 g/L.", "ta": "பயறு வகைகளுடன் பயிர் சுழற்சி செய்யவும், பயிர்க் கழிவுகளை அழிக்கவும்; டிரைக்கோடெர்மா அல்லது சூடோமோனாஸ் லிட்டருக்கு 10 கிராம் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Mancozeb 2.5 g/L or Propiconazole 1 ml/L at 10–15 day intervals.", "ta": "மான்கோசெப் லிட்டருக்கு 2.5 கிராம் அல்லது புரோபிகோனசோல் லிட்டருக்கு 1 மி.லி 10–15 நாள் இடைவெளியில் தெளிக்கவும்."},
+      "prevention": {"en": "Use resistant hybrids and keep proper plant spacing.", "ta": "நோய் எதிர்ப்பு வீரிய ரகங்களைப் பயன்படுத்தவும்; சரியான பயிர் இடைவெளியைப் பராமரிக்கவும்."}
+    },
+    "Grape___Black_rot": {
+      "name": {"en": "Black Rot", "ta": "கருப்பு அழுகல் நோய்"},
+      "pathogen": "Fungus - Guignardia bidwellii",
+      "symptoms": {"en": "Reddish-brown round leaf spots with dark borders; berries shrivel into hard black 'mummies'.", "ta": "இலைகளில் கருமையான விளிம்புடன் சிவப்பு-பழுப்பு வட்டப் புள்ளிகள்; பழங்கள் சுருங்கி கருப்பாகக் கெட்டியாகும்."},
+      "organic": {"en": "Remove shrivelled berries and infected leaves; spray Bordeaux mixture 1%.", "ta": "சுருங்கிய பழங்களையும் பாதிக்கப்பட்ட இலைகளையும் அகற்றவும்; 1% போர்டோ கலவை தெளிக்கவும்."},
+      "chemical": {"en": "Spray Mancozeb 2.5 g/L or Myclobutanil 1 ml/L from early shoot growth.", "ta": "தளிர் வளரத் தொடங்கும் போதிருந்து மான்கோசெப் லிட்டருக்கு 2.5 கிராம் அல்லது மைக்ளோபியூட்டானில் லிட்டருக்கு 1 மி.லி தெளிக்கவும்."},
+      "prevention": {"en": "Prune and train vines for good air flow; keep the vineyard floor clean.", "ta": "நல்ல காற்றோட்டத்திற்காகக் கொடிகளைக் கத்தரித்துப் படரவிடவும்; தோட்டத் தரையைச் சுத்தமாக வைக்கவும்."}
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "name": {"en": "Esca (Black Measles)", "ta": "எஸ்கா (கருப்பு அம்மை) நோய்"},
+      "pathogen": "Fungal complex - Phaeomoniella / Phaeoacremonium",
+      "symptoms": {"en": "'Tiger-stripe' yellow or red bands between leaf veins; berries show dark spots.", "ta": "இலை நரம்புகளுக்கு இடையில் 'புலிக் கோடு' போன்ற மஞ்சள் அல்லது சிவப்புப் பட்டைகள்; பழங்களில் கருப்புப் புள்ளிகள்."},
+      "organic": {"en": "Cut out and burn infected wood; apply Trichoderma paste on pruning wounds.", "ta": "பாதிக்கப்பட்ட கட்டைகளை வெட்டி எரிக்கவும்; கத்தரித்த காயங்களில் டிரைக்கோடெர்மா பசை தடவவும்."},
+      "chemical": {"en": "There is no cure; protect pruning wounds with a fungicide paste such as Thiophanate-methyl.", "ta": "முழுமையான மருந்து இல்லை; கத்தரித்த காயங்களைத் தியோபனேட்-மெத்தில் போன்ற பூஞ்சைக்கொல்லி பசையால் பாதுகாக்கவும்."},
+      "prevention": {"en": "Prune in dry weather, disinfect tools, remove dead vines.", "ta": "வறண்ட காலநிலையில் கத்தரிக்கவும், கருவிகளைக் கிருமிநீக்கம் செய்யவும், இறந்த கொடிகளை அகற்றவும்."}
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "name": {"en": "Leaf Blight (Isariopsis Leaf Spot)", "ta": "இலைக்கருகல் நோய்"},
+      "pathogen": "Fungus - Pseudocercospora vitis",
+      "symptoms": {"en": "Irregular dark brown spots that merge; leaves dry and fall early.", "ta": "ஒழுங்கற்ற அடர் பழுப்புப் புள்ளிகள் ஒன்றிணையும்; இலைகள் காய்ந்து முன்கூட்டியே உதிரும்."},
+      "organic": {"en": "Remove infected leaves; spray Bordeaux mixture 1% or Pseudomonas fluorescens 10 g/L.", "ta": "பாதிக்கப்பட்ட இலைகளை அகற்றவும்; 1% போர்டோ கலவை அல்லது சூடோமோனாஸ் லிட்டருக்கு 10 கிராம் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Copper oxychloride 3 g/L or Mancozeb 2.5 g/L.", "ta": "காப்பர் ஆக்ஸிகுளோரைடு லிட்டருக்கு 3 கிராம் அல்லது மான்கோசெப் லிட்டருக்கு 2.5 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Avoid a dense canopy and excess irrigation; clean up fallen leaves.", "ta": "அடர்த்தியான இலைப்பரப்பு மற்றும் அதிக நீர்ப்பாசனத்தைத் தவிர்க்கவும்; உதிர்ந்த இலைகளைச் சுத்தம் செய்யவும்."}
+    },
+    "Orange___Haunglongbing_(Citrus_greening)": {
+      "name": {"en": "Citrus Greening (HLB)", "ta": "சிட்ரஸ் பசுமை நோய் (HLB)"},
+      "pathogen": "Bacterium - Candidatus Liberibacter, spread by the citrus psyllid insect",
+      "symptoms": {"en": "Blotchy, uneven yellowing of leaves; small, lopsided, bitter fruit.", "ta": "இலைகளில் சீரற்ற திட்டுத் திட்டான மஞ்சள் நிறம்; பழங்கள் சிறியதாக, கோணலாக, கசப்பாக இருக்கும்."},
+      "organic": {"en": "Control psyllid insects with neem oil 3% and yellow sticky traps; remove infected trees.", "ta": "3% வேப்ப எண்ணெய் மற்றும் மஞ்சள் ஒட்டும் பொறிகள் மூலம் சில்லிட் பூச்சிகளைக் கட்டுப்படுத்தவும்; பாதிக்கப்பட்ட மரங்களை அகற்றவும்."},
+      "chemical": {"en": "There is no cure. Control psyllids with Imidacloprid 0.5 ml/L and give micronutrient sprays.", "ta": "மருந்து இல்லை. இமிடாகுளோபிரிட் லிட்டருக்கு 0.5 மி.லி மூலம் சில்லிட் பூச்சிகளைக் கட்டுப்படுத்தவும்; நுண்ணூட்டச் சத்து தெளிக்கவும்."},
+      "prevention": {"en": "Plant certified disease-free saplings and inspect trees regularly.", "ta": "சான்றளிக்கப்பட்ட நோயற்ற கன்றுகளை நடவும்; மரங்களைத் தொடர்ந்து கண்காணிக்கவும்."}
+    },
+    "Peach___Bacterial_spot": {
+      "name": {"en": "Bacterial Spot", "ta": "பாக்டீரியா இலைப்புள்ளி நோய்"},
+      "pathogen": "Bacterium - Xanthomonas arboricola pv. pruni",
+      "symptoms": {"en": "Small water-soaked spots that turn purple-black; the centres fall out leaving 'shot-holes'.", "ta": "சிறிய நீர்க்கசிவுப் புள்ளிகள் ஊதா-கருப்பாக மாறும்; நடுப்பகுதி உதிர்ந்து துளைகள் உருவாகும்."},
+      "organic": {"en": "Remove infected twigs; spray Bordeaux mixture 1% during the dormant season.", "ta": "பாதிக்கப்பட்ட சிறு கிளைகளை அகற்றவும்; செயலற்ற காலத்தில் 1% போர்டோ கலவை தெளிக்கவும்."},
+      "chemical": {"en": "Spray Copper oxychloride 3 g/L + Streptocycline 0.1 g/L.", "ta": "காப்பர் ஆக்ஸிகுளோரைடு லிட்டருக்கு 3 கிராம் + ஸ்ட்ரெப்டோசைக்ளின் லிட்டருக்கு 0.1 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Grow tolerant varieties, avoid overhead irrigation, provide windbreaks.", "ta": "தாங்கும் திறனுள்ள ரகங்களை வளர்க்கவும், மேலிருந்து நீர் பாய்ச்சுவதைத் தவிர்க்கவும், காற்றுத் தடுப்பு அமைக்கவும்."}
+    },
+    "Pepper,_bell___Bacterial_spot": {
+      "name": {"en": "Bacterial Spot", "ta": "பாக்டீரியா இலைப்புள்ளி நோய்"},
+      "pathogen": "Bacterium - Xanthomonas campestris pv. vesicatoria",
+      "symptoms": {"en": "Small dark, water-soaked spots on leaves and fruit; leaves turn yellow and drop.", "ta": "இலைகள் மற்றும் காய்களில் சிறிய கருமையான நீர்க்கசிவுப் புள்ளிகள்; இலைகள் மஞ்சளாகி உதிரும்."},
+      "organic": {"en": "Use hot-water treated, disease-free seed; remove infected plants; spray Pseudomonas fluorescens 10 g/L.", "ta": "சுடுநீர் நேர்த்தி செய்த நோயற்ற விதைகளைப் பயன்படுத்தவும்; பாதிக்கப்பட்ட செடிகளை அகற்றவும்; சூடோமோனாஸ் லிட்டருக்கு 10 கிராம் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Copper oxychloride 3 g/L + Streptocycline 0.1 g/L.", "ta": "காப்பர் ஆக்ஸிகுளோரைடு லிட்டருக்கு 3 கிராம் + ஸ்ட்ரெப்டோசைக்ளின் லிட்டருக்கு 0.1 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Rotate crops for 2–3 years; do not work in the field when plants are wet.", "ta": "2–3 ஆண்டுகள் பயிர் சுழற்சி செய்யவும்; செடிகள் ஈரமாக இருக்கும் போது வயலில் வேலை செய்ய வேண்டாம்."}
+    },
+    "Potato___Early_blight": {
+      "name": {"en": "Early Blight", "ta": "முன் இலைக்கருகல் நோய்"},
+      "pathogen": "Fungus - Alternaria solani",
+      "symptoms": {"en": "Brown spots with rings inside (a 'target' pattern) on the older, lower leaves.", "ta": "கீழ் முதிர்ந்த இலைகளில் வளையம் வளையமாக ('இலக்கு' போன்ற) பழுப்புப் புள்ளிகள்."},
+      "organic": {"en": "Remove infected lower leaves; spray neem oil 3% or Pseudomonas fluorescens 10 g/L.", "ta": "பாதிக்கப்பட்ட கீழ் இலைகளை அகற்றவும்; 3% வேப்ப எண்ணெய் அல்லது சூடோமோனாஸ் லிட்டருக்கு 10 கிராம் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Mancozeb 2.5 g/L or Chlorothalonil 2 g/L every 10–15 days.", "ta": "மான்கோசெப் லிட்டருக்கு 2.5 கிராம் அல்லது குளோரோதலோனில் லிட்டருக்கு 2 கிராம் 10–15 நாட்களுக்கு ஒருமுறை தெளிக்கவும்."},
+      "prevention": {"en": "Rotate crops, use balanced fertilizer, mulch to stop soil splashing onto leaves.", "ta": "பயிர் சுழற்சி செய்யவும், சமச்சீர் உரம் இடவும், மண் தெறிப்பதைத் தடுக்க மூடாக்கு இடவும்."}
+    },
+    "Potato___Late_blight": {
+      "name": {"en": "Late Blight", "ta": "பின் இலைக்கருகல் நோய்"},
+      "pathogen": "Oomycete - Phytophthora infestans",
+      "symptoms": {"en": "Dark, water-soaked patches that spread fast; white mould under the leaves in humid weather.", "ta": "வேகமாகப் பரவும் கருமையான நீர்க்கசிவுத் திட்டுகள்; ஈரப்பதமான காலநிலையில் இலையின் அடியில் வெள்ளைப் பூஞ்சை."},
+      "organic": {"en": "Remove and destroy infected plants immediately; spray Bordeaux mixture 1%.", "ta": "பாதிக்கப்பட்ட செடிகளை உடனடியாக அகற்றி அழிக்கவும்; 1% போர்டோ கலவை தெளிக்கவும்."},
+      "chemical": {"en": "Spray Metalaxyl + Mancozeb 2 g/L or Cymoxanil + Mancozeb 2 g/L; repeat after 7–10 days.", "ta": "மெட்டலாக்சில் + மான்கோசெப் லிட்டருக்கு 2 கிராம் அல்லது சைமாக்சானில் + மான்கோசெப் லிட்டருக்கு 2 கிராம் தெளிக்கவும்; 7–10 நாட்களில் மீண்டும் தெளிக்கவும்."},
+      "prevention": {"en": "Use certified seed tubers, avoid overhead irrigation, earth up the plants well.", "ta": "சான்றளிக்கப்பட்ட விதைக் கிழங்குகளைப் பயன்படுத்தவும், மேலிருந்து நீர் பாய்ச்சுவதைத் தவிர்க்கவும், செடிகளுக்கு நன்றாக மண் அணைக்கவும்."}
+    },
+    "Squash___Powdery_mildew": {
+      "name": {"en": "Powdery Mildew", "ta": "சாம்பல் நோய்"},
+      "pathogen": "Fungus - Podosphaera xanthii",
+      "symptoms": {"en": "White powdery spots on leaves and stems that spread to cover the whole leaf.", "ta": "இலைகள் மற்றும் தண்டுகளில் வெள்ளைப் பொடிப் புள்ளிகள் பரவி முழு இலையையும் மூடும்."},
+      "organic": {"en": "Spray baking soda 5 g/L or diluted milk (1 part milk : 9 parts water) every week.", "ta": "சமையல் சோடா லிட்டருக்கு 5 கிராம் அல்லது நீர்த்த பால் (1 பங்கு பால் : 9 பங்கு நீர்) வாரந்தோறும் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Hexaconazole 1 ml/L or Azoxystrobin 1 ml/L.", "ta": "ஹெக்சகோனசோல் லிட்டருக்கு 1 மி.லி அல்லது அசாக்சிஸ்ட்ரோபின் லிட்டருக்கு 1 மி.லி தெளிக்கவும்."},
+      "prevention": {"en": "Grow in full sun, space plants widely, remove old infected leaves.", "ta": "முழு சூரிய ஒளியில் வளர்க்கவும், செடிகளுக்கு இடையே போதுமான இடைவெளி விடவும், பழைய பாதிக்கப்பட்ட இலைகளை அகற்றவும்."}
+    },
+    "Strawberry___Leaf_scorch": {
+      "name": {"en": "Leaf Scorch", "ta": "இலை தீய்தல் நோய்"},
+      "pathogen": "Fungus - Diplocarpon earlianum",
+      "symptoms": {"en": "Many small purple spots that merge; leaf edges look burnt and dry.", "ta": "பல சிறிய ஊதா நிறப் புள்ளிகள் ஒன்றிணையும்; இலை ஓரங்கள் எரிந்து காய்ந்தது போல் தோன்றும்."},
+      "organic": {"en": "Remove infected leaves after harvest; spray neem oil 3%.", "ta": "அறுவடைக்குப் பின் பாதிக்கப்பட்ட இலைகளை அகற்றவும்; 3% வேப்ப எண்ணெய் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Captan 2 g/L or Copper oxychloride 3 g/L.", "ta": "கேப்டான் லிட்டருக்கு 2 கிராம் அல்லது காப்பர் ஆக்ஸிகுளோரைடு லிட்டருக்கு 3 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Use healthy runners and drip irrigation; replant beds every 2–3 years.", "ta": "ஆரோக்கியமான நாற்றுகள் மற்றும் சொட்டு நீர்ப்பாசனம் பயன்படுத்தவும்; 2–3 ஆண்டுகளுக்கு ஒருமுறை பாத்திகளை மீண்டும் நடவும்."}
+    },
+    "Tomato___Bacterial_spot": {
+      "name": {"en": "Bacterial Spot", "ta": "பாக்டீரியா இலைப்புள்ளி நோய்"},
+      "pathogen": "Bacterium - Xanthomonas spp.",
+      "symptoms": {"en": "Small dark greasy spots on leaves; raised scabby spots on fruit.", "ta": "இலைகளில் சிறிய கருமையான எண்ணெய்ப் பசை போன்ற புள்ளிகள்; பழங்களில் புடைத்த சொறி போன்ற புள்ளிகள்."},
+      "organic": {"en": "Remove infected leaves; spray Pseudomonas fluorescens 10 g/L; use disease-free seedlings.", "ta": "பாதிக்கப்பட்ட இலைகளை அகற்றவும்; சூடோமோனாஸ் லிட்டருக்கு 10 கிராம் தெளிக்கவும்; நோயற்ற நாற்றுகளைப் பயன்படுத்தவும்."},
+      "chemical": {"en": "Spray Copper oxychloride 3 g/L + Streptocycline 0.1 g/L.", "ta": "காப்பர் ஆக்ஸிகுளோரைடு லிட்டருக்கு 3 கிராம் + ஸ்ட்ரெப்டோசைக்ளின் லிட்டருக்கு 0.1 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Rotate crops, avoid overhead watering, do not touch plants when they are wet.", "ta": "பயிர் சுழற்சி செய்யவும், மேலிருந்து நீர் பாய்ச்சுவதைத் தவிர்க்கவும், ஈரமான செடிகளைத் தொட வேண்டாம்."}
+    },
+    "Tomato___Early_blight": {
+      "name": {"en": "Early Blight", "ta": "முன் இலைக்கருகல் நோய்"},
+      "pathogen": "Fungus - Alternaria solani",
+      "symptoms": {"en": "Brown spots with rings inside (a 'target' pattern) on the older, lower leaves; leaves turn yellow.", "ta": "கீழ் முதிர்ந்த இலைகளில் வளையம் வளையமாக ('இலக்கு' போன்ற) பழுப்புப் புள்ளிகள்; இலைகள் மஞ்சளாகும்."},
+      "organic": {"en": "Remove infected lower leaves; spray neem oil 3% or Pseudomonas fluorescens 10 g/L.", "ta": "பாதிக்கப்பட்ட கீழ் இலைகளை அகற்றவும்; 3% வேப்ப எண்ணெய் அல்லது சூடோமோனாஸ் லிட்டருக்கு 10 கிராம் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Mancozeb 2.5 g/L or Chlorothalonil 2 g/L every 10–15 days.", "ta": "மான்கோசெப் லிட்டருக்கு 2.5 கிராம் அல்லது குளோரோதலோனில் லிட்டருக்கு 2 கிராம் 10–15 நாட்களுக்கு ஒருமுறை தெளிக்கவும்."},
+      "prevention": {"en": "Stake the plants, mulch the soil, rotate crops every season.", "ta": "செடிகளுக்குக் குச்சி கட்டவும், மண்ணுக்கு மூடாக்கு இடவும், ஒவ்வொரு பருவத்திலும் பயிர் சுழற்சி செய்யவும்."}
+    },
+    "Tomato___Late_blight": {
+      "name": {"en": "Late Blight", "ta": "பின் இலைக்கருகல் நோய்"},
+      "pathogen": "Oomycete - Phytophthora infestans",
+      "symptoms": {"en": "Large dark, water-soaked patches that spread fast; white mould under the leaves; fruit gets brown patches.", "ta": "வேகமாகப் பரவும் பெரிய கருமையான நீர்க்கசிவுத் திட்டுகள்; இலையின் அடியில் வெள்ளைப் பூஞ்சை; பழங்களில் பழுப்புத் திட்டுகள்."},
+      "organic": {"en": "Remove and destroy infected plants immediately; spray Bordeaux mixture 1%.", "ta": "பாதிக்கப்பட்ட செடிகளை உடனடியாக அகற்றி அழிக்கவும்; 1% போர்டோ கலவை தெளிக்கவும்."},
+      "chemical": {"en": "Spray Metalaxyl + Mancozeb 2 g/L or Cymoxanil + Mancozeb 2 g/L; repeat after 7–10 days.", "ta": "மெட்டலாக்சில் + மான்கோசெப் லிட்டருக்கு 2 கிராம் அல்லது சைமாக்சானில் + மான்கோசெப் லிட்டருக்கு 2 கிராம் தெளிக்கவும்; 7–10 நாட்களில் மீண்டும் தெளிக்கவும்."},
+      "prevention": {"en": "Avoid overhead irrigation, give wide spacing, never plant tomato next to potato.", "ta": "மேலிருந்து நீர் பாய்ச்சுவதைத் தவிர்க்கவும், அதிக இடைவெளி விடவும், உருளைக்கிழங்கு அருகில் தக்காளி நட வேண்டாம்."}
+    },
+    "Tomato___Leaf_Mold": {
+      "name": {"en": "Leaf Mold", "ta": "இலைப் பூஞ்சண நோய்"},
+      "pathogen": "Fungus - Passalora fulva",
+      "symptoms": {"en": "Pale yellow spots on the upper leaf; olive-green velvety mould underneath.", "ta": "இலையின் மேல்புறத்தில் வெளிர் மஞ்சள் புள்ளிகள்; அடிப்புறத்தில் ஆலிவ்-பச்சை வெல்வெட் போன்ற பூஞ்சை."},
+      "organic": {"en": "Improve ventilation and reduce humidity; spray Bacillus subtilis or neem oil 3%.", "ta": "காற்றோட்டத்தை அதிகரித்து ஈரப்பதத்தைக் குறைக்கவும்; பேசில்லஸ் சப்டிலிஸ் அல்லது 3% வேப்ப எண்ணெய் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Chlorothalonil 2 g/L or Mancozeb 2.5 g/L.", "ta": "குளோரோதலோனில் லிட்டருக்கு 2 கிராம் அல்லது மான்கோசெப் லிட்டருக்கு 2.5 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Keep leaves dry, keep polyhouse humidity below 85%, use resistant varieties.", "ta": "இலைகளை உலர வைக்கவும், பசுமைக் குடிலில் ஈரப்பதத்தை 85%-க்குக் கீழ் வைக்கவும், எதிர்ப்பு ரகங்களைப் பயன்படுத்தவும்."}
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "name": {"en": "Septoria Leaf Spot", "ta": "செப்டோரியா இலைப்புள்ளி நோய்"},
+      "pathogen": "Fungus - Septoria lycopersici",
+      "symptoms": {"en": "Many small round spots with dark borders and gray-white centres on the lower leaves.", "ta": "கீழ் இலைகளில் கருமையான விளிம்பும் சாம்பல்-வெள்ளை நடுப்பகுதியும் கொண்ட பல சிறிய வட்டப் புள்ளிகள்."},
+      "organic": {"en": "Remove infected lower leaves, mulch the soil, spray neem oil 3%.", "ta": "பாதிக்கப்பட்ட கீழ் இலைகளை அகற்றவும், மண்ணுக்கு மூடாக்கு இடவும், 3% வேப்ப எண்ணெய் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Mancozeb 2.5 g/L or Chlorothalonil 2 g/L every 7–10 days.", "ta": "மான்கோசெப் லிட்டருக்கு 2.5 கிராம் அல்லது குளோரோதலோனில் லிட்டருக்கு 2 கிராம் 7–10 நாட்களுக்கு ஒருமுறை தெளிக்கவும்."},
+      "prevention": {"en": "Rotate crops for 2 years, stake plants, water at the base.", "ta": "2 ஆண்டுகள் பயிர் சுழற்சி செய்யவும், செடிகளுக்குக் குச்சி கட்டவும், வேரில் நீர் பாய்ச்சவும்."}
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "name": {"en": "Spider Mites", "ta": "சிலந்திப் பேன் தாக்குதல்"},
+      "pathogen": "Pest (mite) - Tetranychus urticae",
+      "symptoms": {"en": "Tiny yellow or white speckles on leaves and fine webbing underneath; leaves turn bronze and dry.", "ta": "இலைகளில் சிறிய மஞ்சள் அல்லது வெள்ளைப் புள்ளிகள், அடியில் மெல்லிய வலை; இலைகள் வெண்கல நிறமாகி காயும்."},
+      "organic": {"en": "Spray a strong jet of water under the leaves; spray neem oil 3% or neem seed kernel extract 5%.", "ta": "இலைகளின் அடியில் வேகமாக நீர் பீய்ச்சவும்; 3% வேப்ப எண்ணெய் அல்லது 5% வேப்பங்கொட்டைச் சாறு தெளிக்கவும்."},
+      "chemical": {"en": "Spray wettable sulphur 2 g/L or Propargite 2 ml/L.", "ta": "நனையும் கந்தகம் லிட்டருக்கு 2 கிராம் அல்லது புரோபர்கைட் லிட்டருக்கு 2 மி.லி தெளிக்கவும்."},
+      "prevention": {"en": "Avoid water stress and dusty conditions; check the undersides of leaves every week.", "ta": "நீர்ப் பற்றாக்குறை மற்றும் தூசி நிறைந்த நிலையைத் தவிர்க்கவும்; வாரந்தோறும் இலைகளின் அடிப்பகுதியைச் சோதிக்கவும்."}
+    },
+    "Tomato___Target_Spot": {
+      "name": {"en": "Target Spot", "ta": "இலக்குப் புள்ளி நோய்"},
+      "pathogen": "Fungus - Corynespora cassiicola",
+      "symptoms": {"en": "Brown spots with light centres and rings, like a target; the fruit can also get spots.", "ta": "இலக்கு போன்ற வளையங்களுடன் வெளிர் நடுப்பகுதி கொண்ட பழுப்புப் புள்ளிகள்; பழங்களிலும் புள்ளிகள் வரலாம்."},
+      "organic": {"en": "Remove infected leaves; spray Bacillus subtilis or Pseudomonas fluorescens 10 g/L.", "ta": "பாதிக்கப்பட்ட இலைகளை அகற்றவும்; பேசில்லஸ் சப்டிலிஸ் அல்லது சூடோமோனாஸ் லிட்டருக்கு 10 கிராம் தெளிக்கவும்."},
+      "chemical": {"en": "Spray Azoxystrobin 1 ml/L or Chlorothalonil 2 g/L.", "ta": "அசாக்சிஸ்ட்ரோபின் லிட்டருக்கு 1 மி.லி அல்லது குளோரோதலோனில் லிட்டருக்கு 2 கிராம் தெளிக்கவும்."},
+      "prevention": {"en": "Prune lower leaves for air flow and avoid overhead irrigation.", "ta": "காற்றோட்டத்திற்காகக் கீழ் இலைகளைக் கத்தரிக்கவும்; மேலிருந்து நீர் பாய்ச்சுவதைத் தவிர்க்கவும்."}
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "name": {"en": "Yellow Leaf Curl Virus", "ta": "மஞ்சள் இலைச்சுருள் வைரஸ் நோய்"},
+      "pathogen": "Virus - Begomovirus, spread by whiteflies",
+      "symptoms": {"en": "Leaves curl upward, turn yellow at the edges and stay small; plants are stunted.", "ta": "இலைகள் மேல்நோக்கிச் சுருண்டு, ஓரங்கள் மஞ்சளாகி சிறியதாக இருக்கும்; செடிகள் வளர்ச்சி குன்றும்."},
+      "organic": {"en": "Remove infected plants; put up yellow sticky traps (12 per acre); spray neem oil 3% against whiteflies.", "ta": "பாதிக்கப்பட்ட செடிகளை அகற்றவும்; மஞ்சள் ஒட்டும் பொறிகளை (ஏக்கருக்கு 12) வைக்கவும்; வெள்ளை ஈக்களுக்கு எதிராக 3% வேப்ப எண்ணெய் தெளிக்கவும்."},
+      "chemical": {"en": "There is no cure for the virus. Control whiteflies with Imidacloprid 0.3 ml/L or Thiamethoxam 0.3 g/L.", "ta": "வைரஸுக்கு மருந்து இல்லை. இமிடாகுளோபிரிட் லிட்டருக்கு 0.3 மி.லி அல்லது தயாமீதாக்சம் லிட்டருக்கு 0.3 கிராம் மூலம் வெள்ளை ஈக்களைக் கட்டுப்படுத்தவும்."},
+      "prevention": {"en": "Raise seedlings under insect-proof nets; grow barrier crops like maize around the field.", "ta": "பூச்சி புகா வலைக்குள் நாற்றுகளை வளர்க்கவும்; வயலைச் சுற்றி மக்காச்சோளம் போன்ற தடுப்புப் பயிர்களை வளர்க்கவும்."}
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "name": {"en": "Mosaic Virus", "ta": "தேமல் வைரஸ் நோய்"},
+      "pathogen": "Virus - Tomato mosaic virus (Tobamovirus)",
+      "symptoms": {"en": "Light and dark green mottled (mosaic) pattern on leaves; leaves may curl or become narrow.", "ta": "இலைகளில் வெளிர் மற்றும் அடர் பச்சை நிறத் தேமல் வடிவம்; இலைகள் சுருண்டு அல்லது குறுகிக் காணப்படும்."},
+      "organic": {"en": "Remove and burn infected plants; wash hands and tools with soap or a milk solution.", "ta": "பாதிக்கப்பட்ட செடிகளை அகற்றி எரிக்கவும்; கைகள் மற்றும் கருவிகளைச் சோப்பு அல்லது பால் கரைசலால் கழுவவும்."},
+      "chemical": {"en": "There is no chemical cure. Disinfect tools with 10% bleach; control aphids if present.", "ta": "இரசாயன மருந்து இல்லை. கருவிகளை 10% ப்ளீச் கரைசலால் சுத்தம் செய்யவும்; அசுவினி இருந்தால் கட்டுப்படுத்தவும்."},
+      "prevention": {"en": "Use certified virus-free seed and resistant varieties; do not smoke near the plants.", "ta": "சான்றளிக்கப்பட்ட வைரஸ் இல்லாத விதைகள் மற்றும் எதிர்ப்பு ரகங்களைப் பயன்படுத்தவும்; செடிகளுக்கு அருகில் புகைபிடிக்க வேண்டாம்."}
+    }
+  }
+}

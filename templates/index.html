@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="hero text-center mb-4">
+  <h1 class="fw-bold" data-i18n="hero_title">AI Crop Doctor</h1>
+  <p class="lead mb-0" data-i18n="hero_sub">Take a photo of a leaf. Get the disease, its severity and the treatment, spoken in Tamil.</p>
+</section>
+
+{% if not model_ready %}
+<div class="alert alert-warning"><i class="bi bi-exclamation-triangle"></i> {{ model_error }}</div>
+{% endif %}
+
+<div class="row g-4">
+  <!-- ===================== INPUT ===================== -->
+  <div class="col-lg-5">
+    <div class="card shadow-sm h-100">
+      <div class="card-header bg-white">
+        <ul class="nav nav-pills card-header-pills" role="tablist">
+          <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tabUpload" type="button"><i class="bi bi-upload"></i> <span data-i18n="tab_upload">Upload</span></button></li>
+          <li class="nav-item"><button class="nav-link" id="cameraTabBtn" data-bs-toggle="pill" data-bs-target="#tabCamera" type="button"><i class="bi bi-camera-video"></i> <span data-i18n="tab_camera">Live Camera</span></button></li>
+        </ul>
+      </div>
+      <div class="card-body">
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="tabUpload">
+            <label id="dropZone" class="drop-zone" for="fileInput">
+              <i class="bi bi-cloud-arrow-up display-5"></i>
+              <div data-i18n="drop_text">Drag & drop a leaf photo here or click to choose</div>
+              <small class="text-muted">JPG / PNG, max 10 MB</small>
+            </label>
+            <input type="file" id="fileInput" accept="image/*" hidden>
+          </div>
+          <div class="tab-pane fade" id="tabCamera">
+            <div class="camera-box">
+              <video id="video" autoplay playsinline muted></video>
+              <div class="camera-guide"></div>
+            </div>
+            <div class="d-flex gap-2 mt-2">
+              <button id="startCam" class="btn btn-outline-success flex-fill" type="button"><i class="bi bi-camera-video"></i> <span data-i18n="start_cam">Start Camera</span></button>
+              <button id="captureBtn" class="btn btn-success flex-fill" type="button" disabled><i class="bi bi-camera"></i> <span data-i18n="capture">Capture</span></button>
+            </div>
+            <canvas id="canvas" hidden></canvas>
+          </div>
+        </div>
+
+        <div id="previewWrap" class="mt-3 d-none">
+          <img id="preview" class="img-fluid rounded preview-img" alt="preview">
+        </div>
+
+        <button id="analyzeBtn" class="btn btn-success btn-lg w-100 mt-3" type="button" disabled>
+          <span id="analyzeSpinner" class="spinner-border spinner-border-sm d-none"></span>
+          <i class="bi bi-search"></i> <span data-i18n="analyze">Analyze Leaf</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== RESULT ===================== -->
+  <div class="col-lg-7">
+    <div id="placeholder" class="card shadow-sm h-100 placeholder-card">
+      <div class="card-body d-flex flex-column justify-content-center align-items-center text-center text-muted">
+        <i class="bi bi-flower3 display-1 text-success"></i>
+        <p class="mt-3" data-i18n="placeholder">Your result will appear here.</p>
+        <ol class="text-start small steps-list">
+          <li data-i18n="step1">Upload or capture a clear photo of one leaf</li>
+          <li data-i18n="step2">AI checks quality and detects the disease</li>
+          <li data-i18n="step3">See where the disease is, how severe it is, and how to treat it</li>
+          <li data-i18n="step4">Listen to the Tamil voice alert</li>
+        </ol>
+      </div>
+    </div>
+
+    <div id="rejectBox" class="alert alert-warning d-none">
+      <h5 class="alert-heading"><i class="bi bi-exclamation-circle"></i> <span data-i18n="retake">Please retake the photo</span></h5>
+      <p id="rejectMsg" class="mb-2"></p>
+      <div id="rejectTop3" class="small"></div>
+    </div>
+
+    <div id="result" class="d-none">
+      <div class="card shadow-sm mb-3">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+            <div>
+              <div class="text-muted small" id="resCrop"></div>
+              <h2 class="fw-bold mb-1" id="resDisease"></h2>
+              <div class="small text-muted" id="resPathogen"></div>
+            </div>
+            <span id="resLevel" class="badge fs-6"></span>
+          </div>
+
+          <div class="row mt-3 g-3">
+            <div class="col-sm-6">
+              <div class="small fw-semibold" data-i18n="confidence">Confidence</div>
+              <div class="progress" style="height: 22px"><div id="confBar" class="progress-bar bg-success"></div></div>
+            </div>
+            <div class="col-sm-6">
+              <div class="small fw-semibold" data-i18n="severity">Leaf area affected</div>
+              <div class="progress" style="height: 22px"><div id="sevBar" class="progress-bar"></div></div>
+            </div>
+          </div>
+
+          <div id="urgentBox" class="alert alert-danger mt-3 mb-0 d-none">
+            <i class="bi bi-alarm"></i> <strong data-i18n="urgent">Severe infection! Treat within 24 hours.</strong>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <button id="playBtn" class="btn btn-warning" type="button"><i class="bi bi-volume-up"></i> <span data-i18n="play_voice">Play Voice Alert</span></button>
+            <a id="reportBtn" class="btn btn-outline-success" target="_blank"><i class="bi bi-file-earmark-text"></i> <span data-i18n="report">Report / PDF</span></a>
+          </div>
+          <audio id="audio" class="d-none"></audio>
+        </div>
+      </div>
+
+      <div class="card shadow-sm mb-3">
+        <div class="card-body">
+          <div class="row g-2 text-center">
+            <div class="col-4"><img id="imgOrig" class="img-fluid rounded result-img"><div class="small mt-1" data-i18n="img_orig">Original</div></div>
+            <div class="col-4"><img id="imgCam" class="img-fluid rounded result-img"><div class="small mt-1" data-i18n="img_cam">AI Focus (Grad-CAM)</div></div>
+            <div class="col-4"><img id="imgSpots" class="img-fluid rounded result-img"><div class="small mt-1" data-i18n="img_spots">Diseased Area</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h6 class="fw-bold" data-i18n="top3">Top 3 predictions</h6>
+          <div id="top3"></div>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6"><div class="card remedy symptoms h-100"><div class="card-body"><h6><i class="bi bi-eye"></i> <span data-i18n="symptoms">Symptoms</span></h6><p id="txtSymptoms" class="mb-0"></p></div></div></div>
+        <div class="col-md-6"><div class="card remedy organic h-100"><div class="card-body"><h6><i class="bi bi-tree"></i> <span data-i18n="organic">Organic Remedy</span></h6><p id="txtOrganic" class="mb-0"></p></div></div></div>
+        <div class="col-md-6"><div class="card remedy chemical h-100"><div class="card-body"><h6><i class="bi bi-droplet"></i> <span data-i18n="chemical">Chemical Remedy</span></h6><p id="txtChemical" class="mb-0"></p></div></div></div>
+        <div class="col-md-6"><div class="card remedy prevention h-100"><div class="card-body"><h6><i class="bi bi-shield-check"></i> <span data-i18n="prevention">Prevention</span></h6><p id="txtPrevention" class="mb-0"></p></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}

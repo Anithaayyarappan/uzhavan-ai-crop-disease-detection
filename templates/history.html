@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+  <h2 class="fw-bold mb-0"><i class="bi bi-bar-chart"></i> <span data-i18n="dash_title">Farm Dashboard</span></h2>
+  <button id="clearBtn" class="btn btn-outline-danger btn-sm" type="button"><i class="bi bi-trash"></i> <span data-i18n="clear">Clear history</span></button>
+</div>
+
+<div class="row g-3 mb-3">
+  <div class="col-6 col-md-3"><div class="card stat"><div class="card-body"><div class="stat-num" id="statTotal">0</div><div class="small" data-i18n="stat_total">Total scans</div></div></div></div>
+  <div class="col-6 col-md-3"><div class="card stat"><div class="card-body"><div class="stat-num text-success" id="statHealthy">0</div><div class="small" data-i18n="stat_healthy">Healthy</div></div></div></div>
+  <div class="col-6 col-md-3"><div class="card stat"><div class="card-body"><div class="stat-num text-warning" id="statDiseased">0</div><div class="small" data-i18n="stat_diseased">Diseased</div></div></div></div>
+  <div class="col-6 col-md-3"><div class="card stat"><div class="card-body"><div class="stat-num text-danger" id="statSevere">0</div><div class="small" data-i18n="stat_severe">Severe</div></div></div></div>
+</div>
+
+<div class="row g-3 mb-3">
+  <div class="col-lg-6"><div class="card shadow-sm h-100"><div class="card-body"><h6 class="fw-bold" data-i18n="chart_diseases">Most common diseases</h6><canvas id="chartDiseases" height="220"></canvas></div></div></div>
+  <div class="col-lg-3"><div class="card shadow-sm h-100"><div class="card-body"><h6 class="fw-bold" data-i18n="chart_levels">Severity levels</h6><canvas id="chartLevels" height="220"></canvas></div></div></div>
+  <div class="col-lg-3"><div class="card shadow-sm h-100"><div class="card-body"><h6 class="fw-bold" data-i18n="chart_trend">Severity over time</h6><canvas id="chartTrend" height="220"></canvas></div></div></div>
+</div>
+
+<div class="card shadow-sm">
+  <div class="card-body table-responsive">
+    <table class="table table-hover align-middle mb-0">
+      <thead><tr>
+        <th></th><th data-i18n="col_date">Date</th><th data-i18n="col_crop">Crop</th><th data-i18n="col_disease">Disease</th>
+        <th data-i18n="col_conf">Confidence</th><th data-i18n="col_sev">Severity</th><th></th>
+      </tr></thead>
+      <tbody id="historyBody"><tr><td colspan="7" class="text-center text-muted" data-i18n="no_scans">No scans yet.</td></tr></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/history.js') }}"></script>
+{% endblock %}

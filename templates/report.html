@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Report #{{ scan.id }} | Uzhavan AI{% endblock %}
+{% block content %}
+{% set ta = (lang == 'ta') %}
+<div class="d-flex justify-content-end gap-2 mb-3 no-print">
+  <a class="btn btn-outline-secondary btn-sm" href="?lang={{ 'en' if ta else 'ta' }}">{{ 'English' if ta else 'தமிழ்' }}</a>
+  <button class="btn btn-success btn-sm" onclick="window.print()"><i class="bi bi-printer"></i> {{ 'அச்சிடு / PDF ஆகச் சேமி' if ta else 'Print / Save as PDF' }}</button>
+</div>
+
+<div class="report card shadow-sm">
+  <div class="card-body p-4">
+    <div class="d-flex justify-content-between align-items-start border-bottom pb-3 mb-3">
+      <div>
+        <h3 class="fw-bold text-success mb-0"><i class="bi bi-flower1"></i> Uzhavan AI | உழவன் AI</h3>
+        <div class="text-muted">{{ 'பயிர் நோய் கண்டறிதல் அறிக்கை' if ta else 'Crop Disease Diagnosis Report' }}</div>
+      </div>
+      <div class="text-end small">
+        <div><strong>{{ 'அறிக்கை எண்' if ta else 'Report No.' }}:</strong> #{{ scan.id }}</div>
+        <div><strong>{{ 'தேதி' if ta else 'Date' }}:</strong> {{ scan.created_at }}</div>
+      </div>
+    </div>
+
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <table class="table table-sm mb-0">
+          <tr><th>{{ 'பயிர்' if ta else 'Crop' }}</th><td>{{ info.crop[lang] }}</td></tr>
+          <tr><th>{{ 'நோய்' if ta else 'Disease' }}</th><td class="fw-bold">{{ info.disease[lang] }}</td></tr>
+          <tr><th>{{ 'காரணி' if ta else 'Cause' }}</th><td>{{ info.pathogen }}</td></tr>
+          <tr><th>{{ 'நம்பகத்தன்மை' if ta else 'Confidence' }}</th><td>{{ scan.confidence }}%</td></tr>
+          <tr><th>{{ 'பாதிப்பு அளவு' if ta else 'Leaf area affected' }}</th><td>{{ scan.severity }}% ({{ level_label }})</td></tr>
+        </table>
+      </div>
+      <div class="col-md-6">
+        <div class="row g-2 text-center">
+          <div class="col-4"><img class="img-fluid rounded" src="{{ url_for('static', filename='uploads/' ~ scan.image) }}"><div class="small">{{ 'அசல்' if ta else 'Original' }}</div></div>
+          <div class="col-4"><img class="img-fluid rounded" src="{{ url_for('static', filename='uploads/' ~ scan.gradcam) }}"><div class="small">Grad-CAM</div></div>
+          <div class="col-4"><img class="img-fluid rounded" src="{{ url_for('static', filename='uploads/' ~ scan.spots) }}"><div class="small">{{ 'பாதித்த பகுதி' if ta else 'Diseased area' }}</div></div>
+        </div>
+      </div>
+    </div>
+
+    {% if scan.level == 'severe' %}
+    <div class="alert alert-danger">{{ 'எச்சரிக்கை! கடுமையான பாதிப்பு. 24 மணி நேரத்திற்குள் சிகிச்சை அளிக்கவும்.' if ta else 'Warning! Severe infection. Treat within 24 hours.' }}</div>
+    {% endif %}
+
+    <h5 class="fw-bold mt-3">{{ 'அறிகுறிகள்' if ta else 'Symptoms' }}</h5>
+    <p>{{ info.symptoms[lang] }}</p>
+    <h5 class="fw-bold">🌿 {{ 'இயற்கை தீர்வு' if ta else 'Organic Remedy' }}</h5>
+    <p>{{ info.organic[lang] }}</p>
+    <h5 class="fw-bold">🧪 {{ 'இரசாயன தீர்வு' if ta else 'Chemical Remedy' }}</h5>
+    <p>{{ info.chemical[lang] }}</p>
+    <h5 class="fw-bold">🛡️ {{ 'தடுப்பு முறைகள்' if ta else 'Prevention' }}</h5>
+    <p>{{ info.prevention[lang] }}</p>
+
+    <p class="small text-muted border-top pt-2 mb-0">
+      {{ 'குறிப்பு: இது AI அளிக்கும் வழிகாட்டல் மட்டுமே. இரசாயன மருந்து தெளிக்கும் முன் உங்கள் உள்ளூர் வேளாண் அலுவலரை அணுகவும்; மருந்து லேபிளில் உள்ள அறிவுரைகளைப் பின்பற்றவும்.' if ta else 'Note: This is AI guidance only. Consult your local agriculture officer before spraying chemicals and always follow the product label.' }}
+    </p>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  // Report text is rendered by Flask, so the navbar toggle reloads the page in the other language.
+  localStorage.setItem("lang", "{{ lang }}");
+  window.onLangChange = (l) => { location.search = "?lang=" + l; };
+</script>
+{% endblock %}

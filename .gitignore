@@ -1,0 +1,12 @@
+git add .venv/
+__pycache__/
+*.pyc
+scans.db
+static/uploads/*
+!static/uploads/.gitkeep
+static/audio/*
+!static/audio/.gitkeep
+output/
+output.zip
+.vscode/
+.idea/
